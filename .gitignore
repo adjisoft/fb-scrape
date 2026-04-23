@@ -1,0 +1,8 @@
+cookies.txt
+post.json
+creds.json
+output/
+*.log
+*.tmp
+*.out
+*.burp

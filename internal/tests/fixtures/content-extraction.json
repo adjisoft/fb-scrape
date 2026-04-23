@@ -1,0 +1,43 @@
+{
+  "resolvedUrl": "https://www.facebook.com/reel/1234567890",
+  "contentType": "reel",
+  "facebookId": "1234567890",
+  "author": "Example Author",
+  "caption": "Example caption",
+  "createdAt": "2026-04-22T12:00:00Z",
+  "media": [
+    {
+      "type": "video",
+      "url": "https://video.xx.fbcdn.net/example-video.mp4",
+      "width": 1080,
+      "height": 1920,
+      "quality": "visible"
+    },
+    {
+      "type": "video",
+      "url": "https://video.xx.fbcdn.net/example-video.mp4",
+      "width": 1080,
+      "height": 1920,
+      "quality": "visible"
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.xx.fbcdn.net/example-image.jpg",
+      "width": 720,
+      "height": 720,
+      "quality": "visible"
+    }
+  ],
+  "comments": [
+    {
+      "author": "Alice",
+      "text": "Komentar pertama",
+      "timestamp": "2026-04-22T12:10:00Z"
+    },
+    {
+      "author": "Bob",
+      "text": "Komentar kedua",
+      "timestamp": "2026-04-22T12:11:00Z"
+    }
+  ]
+}
